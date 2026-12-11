@@ -2,10 +2,10 @@
   "packs": [
     {
       "id": "main",
-      "name": "Маньяк 67",
-      "description": "Бугагашеньки",
+      "name": "Укради брейнрот",
+      "description": "Папа клайпа на сво",
       "version": "1.0.0",
-      "mc_version": "1.12.2",
+      "mc_version": "1.20.1",
       "loader": "forge",
       "loader_version": "",
       "pack_url": "https://github.com/deathseeeeyou/fixlauncher-packs/releases/download/main-1.1.0/pack.zip",
