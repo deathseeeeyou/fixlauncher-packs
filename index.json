@@ -8,7 +8,7 @@
       "mc_version": "1.12.2",
       "loader": "forge",
       "loader_version": "",
-      "pack_url": "https://github.com/deathseeeeyou/fixlauncher-packs/releases/download/main-1.0.0/main.enc",
+      "pack_url": "https://github.com/deathseeeeyou/fixlauncher-packs/releases/download/main-1.1.0/pack.zip",
       "key_salt": "any-string-1"
     }
   ]
