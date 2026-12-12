@@ -7,7 +7,7 @@
       "version": "1.0.0",
       "mc_version": "1.20.1",
       "loader": "forge",
-      "loader_version": "",
+      "loader_version": "47.4.28",
       "pack_url": "https://github.com/deathseeeeyou/fixlauncher-packs/releases/download/main-1.1.0/pack.zip",
       "key_salt": "any-string-1"
     }
