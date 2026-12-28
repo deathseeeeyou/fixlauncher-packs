@@ -8,7 +8,7 @@
       "mc_version": "1.20.1",
       "loader": "forge",
       "loader_version": "47.3.0",
-      "pack_url": "ТВОЯ СТАРАЯ ССЫЛКА",
+      "pack_url": "https://raw.githubusercontent.com/deathseeeeyou/fixlauncher-packs/releases/tag/main-1.1.0",
       "key_salt": "any-string-1",
       "cover_url": "https://raw.githubusercontent.com/deathseeeeyou/fixlauncher-packs/main/covers/main.png",
       "requirements": {
