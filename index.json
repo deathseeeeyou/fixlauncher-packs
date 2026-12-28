@@ -2,14 +2,29 @@
   "packs": [
     {
       "id": "main",
-      "name": "Укради брейнрот",
-      "description": "Папа клайпа на сво",
+      "name": "Маньяк",
+      "description": "Скройся от убийцы, почини все генераторы, либо сам стань убийцей.",
       "version": "1.0.0",
       "mc_version": "1.20.1",
       "loader": "forge",
-      "loader_version": "47.4.28",
-      "pack_url": "https://github.com/deathseeeeyou/fixlauncher-packs/releases/download/main-1.1.0/pack.zip",
-      "key_salt": "any-string-1"
+      "loader_version": "47.3.0",
+      "pack_url": "ТВОЯ СТАРАЯ ССЫЛКА",
+      "key_salt": "any-string-1",
+      "cover_url": "https://raw.githubusercontent.com/deathseeeeyou/fixlauncher-packs/main/covers/main.png",
+      "requirements": {
+        "Операционная система": "Windows 10 / 11",
+        "Процессор": "Intel Core i5",
+        "Оперативная память": "8 ГБ",
+        "Видеокарта": "GTX 750",
+        "Место на диске": "4 ГБ"
+      },
+      "news": [
+        {
+          "title": "Релиз сборки",
+          "date": "28.12.2026",
+          "body": "Сборка доступна для скачивания."
+        }
+      ]
     }
   ]
 }
